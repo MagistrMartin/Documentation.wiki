@@ -44,6 +44,20 @@ User registration and login are done using a third-party service [Auth0](https:/
 
 # Technologies
 
-All the backend services, the discovery server, and the gateway are written in Java using [Spring framework](https://spring.io/) with [JPA](https://spring.io/projects/spring-data-jpa) to work with the database. 
+All the backend services, the discovery server, and the gateway are written in Java 8 using the [Spring framework](https://spring.io/) with [JPA](https://spring.io/projects/spring-data-jpa) to work with the database. The packages are managed with [Maven](https://maven.apache.org/). MySQL is used for the database.
 
 # How to run
+
+After every commit/merge to the master branch, every service is automatically published to the server and used in the production.
+
+To start the service locally, you need to have installed and set up Java 8 and Maven. Then, you can run the service simply with the command 
+
+```sh
+mvn spring-boot:run
+``` 
+
+## Run with VS Code
+
+To run and debug, it is recommended to use an [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack). The Java and Maven must still be installed and set up correctly, including setting the `JAVA_HOME` variable. The detail tutorial to set up java for VS code can be found [here](https://code.visualstudio.com/docs/languages/java). You might also like [Spring boot extension pack](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-boot-dev-pack). After installing and setting up these extensions, you can run and debug all the services locally simply by pressing F5 and setting up breakpoints.
+
+**Warning: All the services are connected to the production database, even if started locally.**
