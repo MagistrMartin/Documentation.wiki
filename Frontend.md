@@ -44,6 +44,10 @@ npm run start:adam
 npm run start:patrik
 ```
 
+**Warning: even if the frontend is run locally it connects to the production API and hence production databases.**
+
+TODO - run and connect front-end to the locally started backend
+
 ## Development with VS Code
 
 For development in VS Code is recommended [JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next) extension and [Prettier Fromater](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
