@@ -1,23 +1,38 @@
-There are three independent front-end applications: Eshop, Administration, and Erecept. All of them use the same backend/API and are single-page applications written in typescript with [React](https://react.dev/).
+There are three independent front-end applications: 
+- Eshop
+- Administration
+- Erecept 
+
+All of them use the same backend/API and are single-page applications written using Typescript with [React](https://react.dev/).
 
 # Administration
 
-This page can be accessed only by users with administration rights. It serves to get all the information about the orders and the current state of the web and to set up everything about products, categories and the whole web. This page is available under the following link: [https://admin.magistrmartin.cz/](https://admin.magistrmartin.cz/).
+This page can be accessed only by users with administration rights. It serves to get all the information about the orders and the current state of the web and to set up everything about products, categories and the whole web. 
+
+This page is available under the following link: [https://admin.magistrmartin.cz/](https://admin.magistrmartin.cz/)
 
 # Eshop
 
-This page is the eshop that is available to customers. It has four different mutations: MagistrMargin, MagistrMarek, MagistrAdam, and MagistrPatrik. All the mutations are the same pages on different domains, but they differ mostly by some labels and names. Some of the mutations also use different prices and discounts. All the differences between mutations are managed using environment files.
+This page is the eshop that is available to customers. It has four different mutations: 
+- MagistrMartin
+- MagistrMarek
+- MagistrAdam
+- MagistrPatrik
+
+All the mutations are the same pages on different domains, but they differ mostly by some labels and names. Some of the mutations also use different prices and discounts. All the differences between mutations are managed using environment files.
 
 The mutations are available under the following links:
 
-- [https://magistrmartin.cz/](https://magistrmartin.cz/)  - Primary e-shop
+- [https://magistrmartin.cz/](https://magistrmartin.cz/) - Primary e-shop found at
 - [https://magistrmarek.cz/](https://magistrmarek.cz/)  - Heureka variant with different prices and discounts
 - [https://magistradam.cz/](https://magistradam.cz/) - Not used yet
 - [https://magistrpatrik.cz/](https://magistrpatrik.cz/) - Not used yet
 
 ## Erecept
 
-This is a separate site serving to reserve electronic prescriptions. It is available under the following link: [https://erecept.magistrmartin.cz/](https://erecept.magistrmartin.cz/)
+This is a separate site serving to reserve electronic prescriptions. 
+
+It is available under the following link: [https://erecept.magistrmartin.cz/](https://erecept.magistrmartin.cz/)
 
 # Common package
 
@@ -44,15 +59,14 @@ npm run start:adam
 npm run start:patrik
 ```
 
-**Warning: even if the frontend is run locally it connects to the production API and hence production databases.**
+:warning: ***Even if the frontend is run locally it connects to the production API and hence production databases.***
 
-TODO - run and connect front-end to the locally started backend
+>  TODO - run and connect front-end to the locally started backend
 
 ## Development with VS Code
 
-For development in VS Code is recommended [JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next) extension and [Prettier Fromater](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+For development in VS Code [JavaScript and TypeScript Nightly](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-next) extensions are recommended along with [Prettier Fromater](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
-## Formating
+## Formatting
 
-The code is formatted using Prettier formatted using a predefined formatting configuration in the repositories. Please install prettier and follow the define formatting rules.
-
+The code is formatted using Prettier using a predefined formatting configuration in the repositories. Please install Prettier and follow the defined formatting rules.
