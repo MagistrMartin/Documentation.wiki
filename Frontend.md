@@ -42,7 +42,17 @@ Some features and utils are shared across all the frontend applications. These u
 
 All the pages are automatically published to the server, and in the case of e-shop to all mutations, after each commit or merge to the master branch.
 
-To run the service locally, you need to install and set up a [Node Package Manager (npm)](https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager). Then, you need to use the following commands to start the application.
+To run the service locally, you need to install and set up a [Node Package Manager (npm)](https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager). 
+
+Before first start, you also need to authenticate with to the package registry with the following command
+
+```sh
+npm login --scope=@magistrmartin --auth-type=legacy --registry=https://npm.pkg.github.com
+```
+
+For authentication use your GitHub login with npm registry authentication token (can be generated in GitHub) as a password.
+
+Then, you need to use the following commands to start the application.
 
 ```sh
 npm install
