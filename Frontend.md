@@ -51,6 +51,7 @@ npm login --scope=@magistrmartin --auth-type=legacy --registry=https://npm.pkg.g
 ```
 
 For authentication use your GitHub login with npm registry authentication token (can be generated in GitHub) as a password.
+In GitHub you can find token generation in `Settings -> Developer settings -> Personal access tokens -> Tokens(classic)`.
 
 Then, you need to use the following commands to start the application.
 
