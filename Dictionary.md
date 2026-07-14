@@ -1,0 +1,2 @@
+# CD čili centrální distribuce 
+je tlačítko v katalogu produktů. Produkty, které mají toto zakliknuto nebo mají zadán parametr sleva nebo rabat, tak se neobjednávají samy automaticky a je tam fialový Je to formální tlačítko, aby bylo přehledné, že to spadá do prioritních produktů pro nákup
